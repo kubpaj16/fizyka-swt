@@ -1,45 +1,16 @@
-# Szczególna teoria względności
+# React + Vite
 
-Edukacyjna strona internetowa o szczególnej teorii względności autorstwa
-Alberta Einsteina. Projekt szkolny z przedmiotu aplikacje internetowe.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Strona przedstawia wprowadzenie historyczne do teorii, omówienie dwóch
-postulatów Einsteina, opis efektów relatywistycznych (dylatacja czasu,
-skrócenie długości, względność jednoczesności), objaśnienie wzoru E = mc²
-oraz ciekawostki. Uzupełnieniem są interaktywne elementy: kalkulator
-dylatacji czasu i quiz sprawdzający wiedzę.
+Currently, two official plugins are available:
 
-## Link do opublikowanej strony
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-https://kubpaj16.github.io/fizyka-swt/
+## React Compiler
 
-## Link do repozytorium
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-https://github.com/kubpaj16/fizyka-swt
+## Expanding the ESLint configuration
 
-## Link do historii commitów
-
-https://github.com/kubpaj16/fizyka-swt/commits/main
-
-## Wykorzystane technologie
-
-- **HTML5** – semantyczne znaczniki (`header`, `nav`, `main`, `section`,
-  `article`, `footer`, `figure`), atrybuty ARIA, opisy `alt` dla obrazów
-- **CSS3** – zmienne CSS, Flexbox, Grid, media queries, efekty `:hover`
-  i `:focus-visible`, motyw jasny i ciemny
-- **JavaScript** – obsługa menu hamburger, przełącznik motywu, kalkulator
-  dylatacji czasu, quiz, przycisk „powrót na górę”
-
-## Funkcjonalności
-
-- **Responsywne menu nawigacyjne** – na desktopie poziome, na urządzeniach
-  mobilnych (≤ 768 px) zwijane do hamburgera z animacją i poprawną obsługą
-  klawisza Escape oraz zamykaniem po kliknięciu linku
-- **Przełącznik jasny/ciemny motyw** – zapisuje wybór w `localStorage`,
-  dzięki czemu preferencja jest pamiętana między odwiedzinami
-- **Kalkulator dylatacji czasu** – na podstawie prędkości wyrażonej w procentach
-  prędkości światła oblicza współczynnik Lorentza γ
-- **Quiz** – 5 pytań jednokrotnego wyboru z wynikiem końcowym i informacją
-  zwrotną
-- **Przycisk „powrót na górę”** – pojawia się po przewinięciu strony,
-  płynnie przewija do początku
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
