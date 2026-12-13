@@ -3,13 +3,14 @@ import Navigation from './components/Navigation';
 import ContentSection from './components/ContentSection';
 import Gallery from './components/Gallery';
 import Footer from './components/Footer';
-import ThemeToggle from './components/ThemeToggle'; // <-- NOWE
-import Calculator from './components/Calculator';   // <-- NOWE
+import ThemeToggle from './components/ThemeToggle';
+import Calculator from './components/Calculator';
 
 export default function App() {
   const navLinks = [
-    { label: 'Start', url: '#' },
-    { label: 'Teoria', url: '#teoria' },
+    { label: 'Wstęp', url: '#wstep' },
+    { label: 'Postulaty', url: '#postulaty' },
+    { label: 'Obliczenia', url: '#obliczenia' },
     { label: 'Galeria', url: '#galeria' }
   ];
 
@@ -22,24 +23,51 @@ export default function App() {
     <div className="app">
       <Header title="Fizyka SWT - Szczególna Teoria Względności" />
       
-      {/* Przycisk motywu dodany pod nagłówkiem */}
-      <div style={{ textAlign: 'center' }}>
+      <div style={{ textAlign: 'center', margin: '20px 0' }}>
         <ThemeToggle />
       </div>
 
       <Navigation links={navLinks} />
       
       <main>
-        <ContentSection title="Wprowadzenie do STW">
-          <p>Tutaj wklej swój dotychczasowy tekst z pracy domowej (np. o postulatach Einsteina).</p>
+        <ContentSection title="Wprowadzenie do STW" id="wstep">
+          <p>
+            Szczególna teoria względności (STW) została opublikowana przez Alberta Einsteina w 1905 roku. 
+            Zrewolucjonizowała ona nasze postrzeganie czasu, przestrzeni i grawitacji, pokazując, że są one 
+            względne i zależą od układu odniesienia obserwatora.
+          </p>
         </ContentSection>
 
-        {/* Kalkulator dodany w sekcji głównej */}
-        <ContentSection title="Obliczenia">
+        <ContentSection title="Postulaty Einsteina" id="postulaty">
+          <p>Cała teoria opiera się na dwóch fundamentalnych założeniach:</p>
+          <ul>
+            <li>
+              <strong>Zasada względności:</strong> Prawa fizyki są jednakowe we wszystkich inercjalnych układach odniesienia.
+            </li>
+            <li>
+              <strong>Stałość prędkości światła:</strong> Prędkość światła w próżni (c ≈ 299 792 458 m/s) jest taka sama dla wszystkich obserwatorów, niezależnie od ich ruchu względem źródła światła.
+            </li>
+          </ul>
+        </ContentSection>
+
+        <ContentSection title="Obliczenia i Dylatacja Czasu" id="obliczenia">
+          <p>
+            Jednym z najsłynniejszych wniosków płynących z STW jest dylatacja czasu. Oznacza to, że czas płynie 
+            wolniej dla obiektów poruszających się z prędkościami bliskimi prędkości światła. 
+            Możesz to sprawdzić za pomocą poniższego kalkulatora:
+          </p>
           <Calculator />
         </ContentSection>
 
-        <ContentSection title="Galeria">
+        <ContentSection title="Równoważność masy i energii" id="emc2">
+          <p>
+            Najbardziej znanym wzorem fizyki jest <strong>E = mc²</strong>. Wynika z niego, że masa i energia 
+            są dwiema stronami tego samego medalu. Nawet niewielka ilość masy może zostać zamieniona 
+            w ogromną ilość energii (i odwrotnie).
+          </p>
+        </ContentSection>
+
+        <ContentSection title="Galeria" id="galeria">
           <Gallery images={images} />
         </ContentSection>
       </main>
