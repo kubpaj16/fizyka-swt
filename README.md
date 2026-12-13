@@ -1,16 +1,20 @@
-# React + Vite
+# Fizyka SWT
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projekt strony internetowej poświęconej Szczególnej Teorii Względności, zmigrowany do Reacta i wdrażany automatycznie.
 
-Currently, two official plugins are available:
+## Wykorzystane technologie
+- React (z wykorzystaniem JSX, props i useState)
+- JavaScript
+- Vite
+- HTML5 i CSS3
+- GitHub Actions (automatyczne wdrażanie)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Uruchomienie lokalne
+Aby uruchomić projekt lokalnie, wykonaj:
+1. `npm install` (instalacja zależności)
+2. `npm run dev` (uruchomienie serwera deweloperskiego)
+3. Otwórz `http://localhost:5173/` w przeglądarce.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Linki
+- **Repozytorium:** [https://github.com/kubpaj16/fizyka-swt](https://github.com/kubpaj16/fizyka-swt)
+- **Opublikowana strona:** [https://kubpaj16.github.io/fizyka-swt/](https://kubpaj16.github.io/fizyka-swt/)
